@@ -19,7 +19,7 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq zsh
       - name: Demo shell
         run: assets/demo-env.sh
-      - uses: charmbracelet/vhs-action@v2
+      - uses: charmbracelet/vhs-action@v3
         with:
           path: assets/demo.tape
       - name: Menu, arts, hosts
